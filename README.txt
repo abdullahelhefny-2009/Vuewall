@@ -1,17 +1,12 @@
-# Vuewall starter
+VUEWALL WEBSITE — VERSION 2
 
-This is the first front-end prototype for Vuewall.
+Files:
+- index.html
+- style.css
+- script.js
 
-## Open it
-1. Extract the ZIP.
-2. Open `index.html` in a browser.
+Upload/replace these three files in the root of your GitHub repository.
+GitHub Pages will publish the update automatically after the commit.
 
-## Important
-The current gallery uses CSS demo artwork, not real downloadable wallpapers. The preview/download button is a temporary placeholder. Before public launch, replace the demo items in `script.js` with actual wallpaper image files and update the preview/download logic to point to those files.
-
-## Main files
-- `index.html` — page structure
-- `style.css` — responsive design and Vuewall visual identity
-- `script.js` — demo gallery, category filters, search and preview modal
-
-Telegram and social links are placeholders and should be replaced with the real Vuewall URLs.
+This version includes a searchable wallpaper gallery, category filters, image previews, and links to open the full-size demo images.
+The current image collection is a demo set loaded from Unsplash. Replace the image URLs in script.js with your own wallpaper image URLs before public launch.
