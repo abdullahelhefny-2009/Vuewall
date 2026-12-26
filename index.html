@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7651f5">
+  <title>Vuewall — One place. Every wallpaper.</title>
+  <meta name="description" content="Discover wallpapers for every screen and every style.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Vuewall home">
+      <span class="brand-mark"><i></i><b></b></span>
+      <span>VUEWALL</span>
+    </a>
+    <nav>
+      <a class="active" href="#explore">Explore</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="telegram" href="#" aria-label="Telegram channel">Join Telegram <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> YOUR SCREEN, YOUR STYLE</div>
+        <h1>Find your<br><em>next wallpaper.</em></h1>
+        <p>A curated collection of wallpapers made for every screen, mood, and style.</p>
+        <a class="primary-btn" href="#explore">Explore wallpapers <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-label="Abstract purple and pink wallpaper artwork">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="glass-card"><span>V</span><small>VUEWALL<br>COLLECTION</small></div>
+        <div class="art-caption">WALLPAPERS<br>WITHOUT LIMITS.</div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-head">
+        <div><div class="eyebrow">BROWSE YOUR VIBE</div><h2>Explore categories</h2></div>
+      </div>
+      <div class="category-row" id="categoryFilters">
+        <button class="chip selected" data-category="All">All wallpapers</button>
+        <button class="chip" data-category="Liquid Glass">Liquid Glass</button>
+        <button class="chip" data-category="AMOLED">AMOLED</button>
+        <button class="chip" data-category="Minimal">Minimal</button>
+        <button class="chip" data-category="Nature">Nature</button>
+        <button class="chip" data-category="Abstract">Abstract</button>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="explore">
+      <div class="section-head gallery-head">
+        <div><div class="eyebrow">THE WALLPAPER LIBRARY</div><h2>Fresh for your screen<span class="dot">.</span></h2></div>
+        <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Search wallpapers..." aria-label="Search wallpapers"></label>
+      </div>
+      <div class="gallery" id="gallery"></div>
+      <p class="empty hidden" id="emptyState">No wallpapers found. Try another search.</p>
+      <p class="demo-note">Preview collection · Replace these demo artworks with your own wallpapers before launch.</p>
+    </section>
+
+    <section class="cta" id="about">
+      <div class="cta-mark"><i></i><b></b></div>
+      <div><div class="eyebrow">STAY IN THE LOOP</div><h2>Your next favorite<br>wallpaper is waiting.</h2></div>
+      <a class="primary-btn" href="#">Follow Vuewall <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark"><i></i><b></b></span><span>VUEWALL</span></a><span>One place. Every wallpaper.</span><span>© <span id="year"></span> Vuewall</span></footer>
+
+  <div class="modal hidden" id="previewModal" role="dialog" aria-modal="true" aria-label="Wallpaper preview">
+    <button class="modal-close" id="closeModal" aria-label="Close preview">×</button>
+    <div class="preview-art" id="previewArt"></div>
+    <div class="preview-info"><div><strong id="previewTitle"></strong><small id="previewCategory"></small></div><a class="primary-btn" id="downloadBtn" download>Download <span>↓</span></a></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
